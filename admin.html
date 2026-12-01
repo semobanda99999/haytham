@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة إدارة HAYTHAM</title><link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<aside class="sidebar"><div class="logo"><b>H</b><span>HAYTHAM<small>ADMIN PANEL</small></span></div>
+<div class="admin-label">القائمة الرئيسية</div>
+<a class="selected" href="#overview">▦　 نظرة عامة</a><a href="#exams">✎　 إدارة الامتحانات</a><a href="#materials">▤　 المكتبة التعليمية</a><a href="#students">♙　 الطلاب</a>
+<div class="side-note">نسخة تجريبية محلية<br>البيانات محفوظة على هذا المتصفح فقط.</div><a href="index.html" class="back">←　العودة للموقع</a></aside>
+<main class="main"><div id="adminGate" class="panel"><h2>دخول المدير</h2><p id="adminStatus">سجّل الدخول بحساب تم منحه صلاحية المدير في قاعدة البيانات.</p><form id="adminLogin" class="form-grid"><label>البريد الإلكتروني<input id="adminEmail" type="email" required></label><label>كلمة المرور<input id="adminPassword" type="password" required></label><button class="primary">تسجيل الدخول</button></form></div><div id="adminApp" style="display:none">
+<header><div><span class="kicker">مساحة الإدارة</span><h1>أهلاً بيك في لوحة التحكم 👋</h1><p>من هنا تقدر تدير محتوى منصتك التعليمية.</p></div><span class="admin-avatar">H</span></header>
+<section class="stats" id="overview"><article><span>إجمالي الطلاب</span><b id="studentCount">0</b><small>يتطلب ربط قاعدة بيانات لحساب حقيقي</small></article><article><span>الامتحانات المنشورة</span><b id="examCount">0</b><small>امتحانات محفوظة في هذا المتصفح</small></article><article><span>المواد المضافة</span><b id="materialCount">0</b><small>عناصر المكتبة التعليمية</small></article></section>
+<section class="panel" id="exams"><div class="panel-head"><div><h2>إدارة الامتحانات</h2><p>أضف نموذج امتحان تجريبي يظهر في قائمة الإدارة.</p></div></div>
+<form id="examForm" class="form-grid"><label>اسم الامتحان<input id="examName" required placeholder="مثال: اختبار الوحدة الأولى"></label><label>المرحلة<select id="examStage"><option>الإعدادية</option><option>الثانوية</option><option>الجامعة</option></select></label><label>الصف الدراسي<input id="examGrade" required placeholder="مثال: الثالث الإعدادي"></label><label>المادة<input id="examSubject" required placeholder="مثال: العلوم"></label><button class="primary" type="submit">＋ إضافة الامتحان</button></form>
+<div class="table-wrap"><table><thead><tr><th>الامتحان</th><th>المرحلة</th><th>الصف</th><th>المادة</th><th></th></tr></thead><tbody id="examRows"><tr><td colspan="5" class="empty">لا توجد امتحانات مضافة حتى الآن.</td></tr></tbody></table></div></section>
+<section class="panel" id="materials"><div class="panel-head"><div><h2>المكتبة التعليمية</h2><p>سجل روابط الملخصات والفيديوهات التعليمية.</p></div></div>
+<form id="materialForm" class="form-grid"><label>اسم المحتوى<input id="materialName" required placeholder="مثال: مراجعة الفصل الأول"></label><label>نوع المحتوى<select id="materialType"><option>ملخص PDF</option><option>فيديو شرح</option><option>رابط خارجي</option></select></label><label class="wide">رابط المحتوى<input id="materialUrl" type="url" required placeholder="https://..."></label><button class="primary" type="submit">＋ إضافة للمكتبة</button></form>
+<div id="materialRows" class="material-list"><p class="empty">لا توجد مواد مضافة حتى الآن.</p></div></section>
+<section class="panel" id="students"><h2>إدارة الطلاب</h2><p>قائمة الطلاب الفعلية ستظهر بعد ربط نظام تسجيل الحسابات وقاعدة البيانات.</p><div class="student-placeholder">♙<b>إدارة حسابات الطلاب</b><span>غير مفعّلة في النموذج التجريبي</span></div></section>
+<footer>HAYTHAM · لوحة إدارة تجريبية · لا تستخدمها لحفظ بيانات حقيقية.</footer>
+</div></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="admin.js"></script>
+</body></html>
