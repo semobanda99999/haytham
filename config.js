@@ -1,7 +1,5 @@
-// بيانات مشروع HAYTHAM على Supabase
-// Publishable key مخصص للاستخدام في المتصفح مع تفعيل RLS.
-// لا تضع Secret key أو service_role هنا.
+// HAYTHAM Supabase Configuration
 window.HAYTHAM_CONFIG = {
-  supabaseUrl: "https://xkvjchwvalmbcuydxpub.supabase.com",
+  supabaseUrl: "https://xkvjchwvalmbcuydxpub.supabase.co",
   supabaseAnonKey: "sb_publishable_W5a0KLewFJR9ceQrGUiT1w_EUxxPow-"
 };
