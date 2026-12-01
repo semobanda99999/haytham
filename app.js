@@ -11,7 +11,7 @@ $$('.stage-card').forEach(card=>card.addEventListener('click',()=>{
   $('#stageDialog').close();
   toast(`اخترت ${b.textContent}. أنشئ حسابك لحفظ صفك ومتابعة المحتوى.`);
   $('#loginDialog').showModal();
-}));
+ }));
  $('#stageDialog').showModal();
 }));
 $$('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
